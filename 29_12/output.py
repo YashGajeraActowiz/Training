@@ -1,0 +1,100 @@
+import gzip,json
+import os
+
+
+def unzip(file):
+    return json.load(gzip.open(file, "rt", encoding="utf-8"))
+
+def pharse(dataa):
+    output = {"items": []}
+
+    # data.cards[4].card.card.gridElements.infoWithStyle.items[0].displayName
+    it = dataa.get("data", {}).get("cards", {})
+    # car = it.get("card",{}).get("card",{}).get("gridElements",{}).get("infoWithStyle",{})
+    for item in it:
+        # print(item)
+        ite = item.get("card", {}).get("card", {}).get("gridElements", {}).get("infoWithStyle", {}).get("items", {})
+        # print(ite)
+        for i in ite:
+            d = {}
+            d["displayName"] = i.get("displayName")
+            d["Brand"] = i.get("brand")
+
+            variation = []
+            # data.cards[4].card.card.gridElements.infoWithStyle.items[0].variations[0].skuId
+            for j in i.get("variations"):
+
+                v = {}
+                v["skuId"] = j.get("skuId")
+                v["spinId"] = j.get("spinId")
+                v["quantity"] = j.get("quantityDescription")
+                # v["imageIds"]=f"https://media-assets.swiggy.com/swiggy/"+j.get("imageIds")
+                v["imageIds"] = []
+                for img in j.get("imageIds"):
+                    v["imageIds"].append(f"https://media-assets.swiggy.com/swiggy/" + img)
+                v["mrp"] = j.get("price", {}).get("mrp", {}).get("units")
+                v["currencyCode"] = j.get("price", {}).get("mrp", {}).get("currencyCode")
+                v["offerPrice"] = j.get("price", {}).get("offerPrice", {}).get("units")
+                v["discountValue"] = j.get("price", {}).get("discountValue", {}).get("units")
+                v["offerApplied"] = j.get("price", {}).get("offerApplied", {}).get("listingDescription", {})
+                # data.cards[4].card.card.gridElements.infoWithStyle.items[0].variations[0].cartAllowedQuantity.allowedQuantity
+                v["cartAllowedQuantity"] = j.get("cartAllowedQuantity", {}).get("allowedQuantity")
+                # data.cards[4].card.card.gridElements.infoWithStyle.items[0].variations[0].inventory.inStock
+                v["inStock"] = j.get("inventory", {}).get("inStock")
+                v["weightInGrams"] = j.get("weightInGrams")
+                v["subCategoryType"] = j.get("subCategoryType")
+                v["podId"] = j.get("podId")
+                v["shortDescription"] = j.get("shortDescription")
+
+                # m={}
+                # for k in j.get("medias",{}):
+                #     if k.get("id"):
+                #         m["id"]=f"https://media-assets.swiggy.com/swiggy/"+k.get("id")
+                #     # if k.get("thumbnailId"):
+                #     m["thumbnailId"]=f"https://media-assets.swiggy.com/swiggy/"+k.get("thumbnailId")
+                # v["medias"]=m
+
+                mm = []
+                for k in j.get("medias"):
+                    m = {}
+                    if k.get("id"):
+                        m["id"] = f"https://media-assets.swiggy.com/swiggy/" + k.get("id")
+                    if k.get("thumbnailId"):
+                        m["thumbnailId"] = f"https://media-assets.swiggy.com/swiggy/" + k.get("thumbnailId")
+                    mm.append(m)
+                v["medias"] = mm
+
+                if j.get("rating", {}):
+                    v["rate"] = j.get("rating", {}).get("value")
+                    v["count"] = j.get("rating", {}).get("count")
+
+                variation.append(v)
+            d["variations"] = variation
+            d["productId"] = i.get("productId")
+            output["items"].append(d)
+    return output
+
+
+final_output={}
+all=os.listdir("D://29_12\Pages")
+final_all=[]
+for i in all:
+    if ".json.gz" in i:
+        final_all.append(i)
+
+for i in final_all:
+    print(i)
+    data=unzip(i)
+    output=""
+    if data.get("statusCode")==0:
+        output=pharse(data)
+        final_output[i]=output
+        print(i,"done")
+    else:
+        print(i,"invalid")
+
+
+print(final_output)
+f1=open("ans.json","w")
+json.dump(final_output,f1,indent=4)
+f1.close()
