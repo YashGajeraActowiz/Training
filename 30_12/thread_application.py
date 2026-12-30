@@ -96,7 +96,7 @@ for i in all:
         print(i,"invalid")
 
 
-print(final_output)
-f1=open("ans.json","w")
-json.dump(final_output,f1,indent=4)
-f1.close()
+# print(final_output)
+# f1=open("ans.json","w")
+# json.dump(final_output,f1,indent=4)
+# f1.close()

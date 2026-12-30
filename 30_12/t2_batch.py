@@ -22,4 +22,4 @@ def batchMain():
             batch=[]
     if len(batch)!=0:
         insert(batch)
-batchMain()
+# batchMain()

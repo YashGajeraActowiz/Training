@@ -27,4 +27,4 @@ def main():
             print(i)
     en = time.perf_counter()
     return en-st
-print(main())
+# print(main())

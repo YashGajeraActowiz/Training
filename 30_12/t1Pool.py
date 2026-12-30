@@ -23,4 +23,4 @@ for i in range(5000):
     if data not in all_data:
         all_data.append(main())
 
-print(all_data)
+# print(all_data)
