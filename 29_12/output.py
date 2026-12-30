@@ -76,13 +76,14 @@ def pharse(dataa):
 
 
 final_output={}
-all=os.listdir("D://29_12\Pages")
-final_all=[]
-for i in all:
-    if ".json.gz" in i:
-        final_all.append(i)
+all=os.listdir("D:\Training//29_12\Pages")
 
-for i in final_all:
+# final_all=[]
+# for i in all:
+#     if ".json.gz" in i:
+#         final_all.append(i)
+os.chdir("D:\Training//29_12\Pages")
+for i in all:
     print(i)
     data=unzip(i)
     output=""
