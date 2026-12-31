@@ -8,7 +8,7 @@ with open('p1_data.html','r',encoding='utf-8') as f:
 tree=html.fromstring(data)
 # print(tree)
 
-scraped_at=datetime.now().isoformat()
+scraped_at=datetime.now().strftime("%Y-%m-%dT%H:%M:%S")
 
 book_name=tree.xpath("string(//div[@class='col-sm-6 product_main']/h1/text())")
 
