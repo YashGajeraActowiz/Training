@@ -17,5 +17,5 @@ def main(n):
     for i in n:
         t=threading.Thread(target=fun,args=[i[0],i[1]])
         t.start()
-# main(n)
-# print(output)
+main(n)
+print(output)

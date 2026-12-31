@@ -96,6 +96,6 @@ for i in all:
 
 
 print(final_output)
-f1=open("ans.json","w")
+f1=open("ans.json","w",encoding="UTF-8")
 json.dump(final_output,f1,indent=4)
 f1.close()

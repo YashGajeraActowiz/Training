@@ -20,11 +20,11 @@ def func(sec):
 
 def main():
     st=time.perf_counter()
-    with ThreadPoolExecutor() as executor:
+    with ThreadPoolExecutor(max_workers=5) as executor:
         l=[3,1,5]
         result=executor.map(func,l)
         for i in result:
             print(i)
     en = time.perf_counter()
     return en-st
-# print(main())
+print(main())
