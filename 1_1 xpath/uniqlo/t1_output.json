@@ -1,35 +1,34 @@
 {
-    "style_id": "478278",
-    "variant_id": "478278-69-002-000",
-    "product_name": "ハイブリッドダウンコート",
+    "style_id": "486171",
+    "variant_id": "486171-69-002-000",
+    "product_name": "パフテックジャケット",
     "description": [
-        "フィルパワー750+*のプレミアムダウンを使用し軽くて暖かい。*IDFB法による原料段階で測定。",
-        "背中の内側はメッシュ、外側はベンチレーション構造で、ムレにくく快適。",
+        "最新テクノロジーで髪の毛の約1/5の細さを含む中空繊維で作られた高機能中綿「パフテック」。水分や湿気に強く、軽くて暖かい。*髪の毛の太さを0.08mmとし、ポリエステル繊維と比較。",
+        "手洗いできてお手入れが簡単。ダウンより乾きやすい。",
         "小雨程度の水をはじく撥水加工*。*生地表面に撥水剤を固着させているため、撥水効果が長持ちします。加工は永久的ではありません。",
-        "フードは取り外し可能。スタンドカラーとしても着用できる。",
-        "フロントは前立て付きで、雨風が浸入しづらく、防寒性を高める。"
+        "すっきりとした印象のレギュラーフィット。3Dカット設計で可動域が広く、腕を上げやすい。",
+        "パッカブルで持ち運びが簡単。"
     ],
-    "category": "ダウン・ウルトラライトダウン",
-    "subcategory": "コート",
+    "category": "パフテック",
+    "subcategory": "ジャケット",
     "colour": "NAVY",
     "size": "XS",
-    "material": "表地: 100% ポリエステル ( 59% リサイクルポリエステル繊維を使用 )/ 中わた: 身頃上部分: 90% ダウン, 10% フェザー/ 身頃下部分: 外袖: 70% ポリエステル, 30% レーヨン/ 本体脇部分: 内袖: 60% ポリエステル, 40% レーヨン/ メッシュ部分: フード: 100% ポリエステル/ 裏地: 100% ポリエステル/ ポケット布: 100% ポリエステル",
-    "selling_price": 9990.0,
+    "material": "表側: 100% ナイロン ( 46% リサイクルナイロン繊維を使用 )/ 中わた: 100% ポリエステル ( 20% リサイクルポリエステル繊維を使用 )/ 裏側: 100% ナイロン ( 46% リサイクルナイロン繊維を使用 )/ ポケット布: 100% ポリエステル",
+    "selling_price": 4990.0,
     "currency": "JPY",
     "promotion_available": true,
     "is_discounted": false,
-    "promo_price": 9990,
-    "variant_url": "https://www.uniqlo.com/jp/ja/products/E478278-000/00?colorDisplayCode=69&sizeDisplayCode=004",
+    "promo_price": 4990,
+    "variant_url": "https://www.uniqlo.com/jp/ja/products/E486171-000/00?colorDisplayCode=69&sizeDisplayCode=004",
     "rating_average": 4.4,
-    "review_count": 842,
+    "review_count": 359,
     "image_urls": [
-        "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/478278/item/jpgoods_69_478278_3x4.jpg",
-        "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/478278/sub/jpgoods_478278_sub3_3x4.jpg",
-        "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/478278/sub/jpgoods_478278_sub4_3x4.jpg",
-        "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/478278/sub/jpgoods_478278_sub5_3x4.jpg",
-        "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/478278/sub/jpgoods_478278_sub13_3x4.jpg",
-        "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/478278/sub/goods_478278_sub14_3x4.jpg",
-        "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/478278/sub/goods_478278_sub15_3x4.jpg"
+        "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/486171/item/jpgoods_69_486171_3x4.jpg",
+        "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/486171/sub/jpgoods_486171_sub3_3x4.jpg",
+        "https://image.uniqlo.com/UQ/ST3/jp/imagesgoods/486171/sub/jpgoods_486171_sub4_3x4.jpg",
+        "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486171/sub/goods_486171_sub11_3x4.jpg",
+        {},
+        "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/486171/sub/goods_486171_sub14_3x4.jpg"
     ],
-    "scraped_at": "2027-01-01T18:25:07"
+    "scraped_at": "2027-01-01T18:29:18"
 }

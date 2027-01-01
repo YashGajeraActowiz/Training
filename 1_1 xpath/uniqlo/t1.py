@@ -4,7 +4,7 @@ from lxml import html
 from datetime import datetime
 scraped_at=datetime.now().strftime("%Y-%m-%dT%H:%M:%S")
 
-url="https://www.uniqlo.com/jp/ja/products/E478278-000/00?colorDisplayCode=09&sizeDisplayCode=004"
+url="https://www.uniqlo.com/jp/ja/products/E486171-000/00?colorDisplayCode=69&sizeDisplayCode=004"
 
 res=requests.get(url)
 data=res.content
