@@ -1,110 +1,73 @@
 {
-    "url": "https://minutes.noon.com/uae-en/now-product/ZEF233CE492EB42312C0AZ-1/",
-    "sku": "ZEF233CE492EB42312C0AZ-1",
+    "url": "https://minutes.noon.com/uae-en/now-product/ZBC4F6E4162FA8D2C671AZ-1/",
+    "sku": "ZBC4F6E4162FA8D2C671AZ-1",
     "currency": "",
-    "brand": "Bayara",
-    "mrp": 9.2,
-    "title": "Plastic Bottle",
-    "size": "7g",
-    "selling_price": 8.2,
-    "discount_percent": null,
+    "brand": "generic",
+    "mrp": 14.7,
+    "title": "India",
+    "size": "450-500g",
+    "selling_price": 13.5,
+    "discount_percent": "8%",
     "images": [
-        "https://f.nooncdn.com/p/pzsku/ZEF233CE492EB42312C0AZ/45/1750010417/1b7f1e7e-f62a-463b-9b4e-c41f5d4e6a34.jpg?width=940",
-        "https://f.nooncdn.com/p/pzsku/ZEF233CE492EB42312C0AZ/45/1750010417/708a5ee2-dbb6-4f38-8629-fe4d11aa5ff6.jpg?width=940",
-        "https://f.nooncdn.com/p/pzsku/ZEF233CE492EB42312C0AZ/45/1750010418/33f87ebe-667f-4fe0-8322-b9f20fba5774.jpg?width=940",
-        "https://f.nooncdn.com/p/pzsku/ZEF233CE492EB42312C0AZ/45/1750010418/58e66c93-5d02-43df-9d5a-de2c9e0b4de1.jpg?width=940"
+        "https://f.nooncdn.com/p/pzsku/ZBC4F6E4162FA8D2C671AZ/31848/_/1790765962/52161113-b83f-4991-a5d1-e68f4cfe6ee9.png?width=940",
+        "https://f.nooncdn.com/p/pzsku/ZBC4F6E4162FA8D2C671AZ/31848/_/1790765962/a9e90d0e-7516-41e2-afc3-c869e3c75cc9.png?width=940",
+        "https://f.nooncdn.com/p/pzsku/ZBC4F6E4162FA8D2C671AZ/31848/_/1790765962/c8ec3357-3399-43e7-906f-60ad08d0b918.png?width=940",
+        "https://f.nooncdn.com/p/pzsku/ZBC4F6E4162FA8D2C671AZ/31848/_/1790928972/587a0f21-c3cb-4fb3-bab7-224ac1a1bfb3.jpg?width=940"
     ],
     "select_option": [],
     "nutrition_facts": {
-        "Calories": {
-            "Per serving": "29kcal/121KJ",
-            "daily_value": "-"
-        },
-        "TotalFat": {
-            "Per serving": "0.5g",
-            "daily_value": "1%"
-        },
-        "Ofwhichsaturated": {
-            "Per serving": "0g",
-            "daily_value": "0%"
-        },
-        "Transfat": {
-            "Per serving": "0g",
-            "daily_value": "-"
-        },
-        "Cholesterol": {
-            "Per serving": "0mg",
-            "daily_value": "0%"
-        },
-        "Sodium": {
-            "Per serving": "20mg",
-            "daily_value": "1%"
-        },
-        "TotalCarbohydrate": {
-            "Per serving": "4g",
-            "daily_value": "2%"
-        },
-        "DietaryFiber": {
-            "Per serving": "3g",
-            "daily_value": "11%"
-        },
-        "Totalsugar": {
-            "Per serving": "1g",
-            "daily_value": "1%"
-        },
-        "Includedaddedsugar": {
-            "Per serving": "0g",
-            "daily_value": "0%"
+        "Energy": {
+            "Per serving": "20kcal",
+            "daily_value": null
         },
         "Protein": {
-            "Per serving": "2g",
-            "daily_value": "4%"
+            "Per serving": "2.0g",
+            "daily_value": null
+        },
+        "Carbohydrate": {
+            "Per serving": "2.2g",
+            "daily_value": null
+        },
+        "Fiber": {
+            "Per serving": "3.0g",
+            "daily_value": null
+        },
+        "TotalFat": {
+            "Per serving": "0.3g",
+            "daily_value": null
+        },
+        "Sugars": {
+            "Per serving": "0.4g",
+            "daily_value": null
         }
     },
     "overview": [
-        "Calories",
-        "29kcal/121KJ",
-        "-",
-        "TotalFat",
-        "0.5g",
-        "1%",
-        "Ofwhichsaturated",
-        "0g",
-        "0%",
-        "Transfat",
-        "0g",
-        "-",
-        "Cholesterol",
-        "0mg",
-        "0%",
-        "Sodium",
-        "20mg",
-        "1%",
-        "TotalCarbohydrate",
-        "4g",
-        "2%",
-        "DietaryFiber",
-        "3g",
-        "11%",
-        "Totalsugar",
-        "1g",
-        "1%",
-        "Includedaddedsugar",
-        "0g",
-        "0%",
+        "Energy",
+        "20kcal",
+        null,
         "Protein",
-        "2g",
-        "4%"
+        "2.0g",
+        null,
+        "Carbohydrate",
+        "2.2g",
+        null,
+        "Fiber",
+        "3.0g",
+        null,
+        "TotalFat",
+        "0.3g",
+        null,
+        "Sugars",
+        "0.4g",
+        null
     ],
     "specifications": {
-        "Product Packaging": "Plastic Bottle",
-        "Size": "7",
+        "F&B Country of Origin": "India",
+        "Size": "450-500",
         "Size Unit": "grams",
-        "Item Pack Quantity": "Single",
-        "Country of Origin": "United Arab Emirates (UAE)",
-        "Product Ingredients": "Parsley",
+        "Country of Origin": "India",
         "Dietary Needs": "Vegetarian",
-        "Storage Requirements": "Ambient(18-25 C)"
+        "Storage Requirements": "Chilled(2-6)"
     },
-    "serving_note": "Note: Amount are per serving (serving size 10 g / راسم البصلة ١٠ ع)"
+    "serving_note": ""
 }

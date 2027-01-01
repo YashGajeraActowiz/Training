@@ -17,6 +17,10 @@ currency=tree.xpath("string(//span[@class='_currency_1u3uk_25 _currencyOverride_
 str_json=tree.xpath("string(//div[@class='_contentWrapper_12ebr_25']/script/text())")
 item_json=json.loads(str_json)
 brand=item_json.get("brand",{}).get("name",{})
+if not brand:
+    brand=brandCode_re = (re.search(r'brandCode:\s*"([^"]+)"', data))
+    if brand:
+        brand=brand.group(1)
 mrp=tree.xpath("string(//span[@class='_oldPrice_1u3uk_101 _oldPriceOverride_6r7vn_12']/text())")
 title=item_json.get("additionalProperty",{})[0].get("value",{})
 size=item_json.get("size",{})
